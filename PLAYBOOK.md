@@ -37,3 +37,6 @@ Copy `engine/*.py` next to the new scripts in `weekN/source/`.
 
 ## Housekeeping
 Keep each mp4 under 40 MB. Remove mp4 files from `weekN` folders once all of that week's videos are public.
+
+## First batch only
+Week 1 started a day early, so the batch made on 31 December 2026 also needs one early-slot quiz for 2027-01-01. Make and send that one first, because it posts the next day.
