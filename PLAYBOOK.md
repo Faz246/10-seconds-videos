@@ -27,11 +27,16 @@ Copy `engine/*.py` next to the new scripts in `weekN/source/`.
 
 ## Titles, descriptions and hashtags
 - Title in English, under 100 characters, ending in `#Shorts` for vertical videos.
-- Description: two or three plain sentences, one question for the comments, a subscribe line, the sources, then 40 to 55 unique hashtags. Never more than 58 in total.
+- Description: two or three plain sentences, one question for the comments, a subscribe line, the sources, then as many hashtags as truly describe the video (usually 30 to 45), never more than 58. Leave out #viral, #trending and any place, language or topic that is not in the video: YouTube can remove videos for unrelated hashtags.
+- `tags`: 10 to 14 hidden keyword phrases that people really type, under 480 characters in total, including common misspellings and one or two in the target language. Pick them from the channel's own search terms and from YouTube search.
+- Put the phrase people search for in the title and in the first line of the description.
+
+## The first second
+Across all Shorts up to 25 December 2026, only about 34% of feed views became engaged views, so most people swiped straight away. Frame one must show the most striking picture of the video with movement and at most six words. No fade-in, no logo, no slow build. Compare the engaged share (engagedViews / views) for each video every week.
 - One translated title and short description for the target region.
 
 ## schedule.json entry
-`date`, `slot` ("early" = quiz, "late" = before or long video), `approved`, `region`, `youtube_id` (null for new videos), `video_url` (raw link on the `videos` branch), `title`, `description`, `language_code`, `localized_title`, `localized_description`, and `thumbnail_url` for long videos.
+`date`, `slot` ("early" = quiz, "late" = before or long video), `approved`, `region`, `youtube_id` (null for new videos), `video_url` (raw link on the `videos` branch), `title`, `description`, `tags`, `language_code`, `localized_title`, `localized_description`, and `thumbnail_url` for long videos.
 
 **`approved` starts as `false`. Only Faizal's own reply in chat, after he has been sent the videos, may turn it to `true`.**
 
