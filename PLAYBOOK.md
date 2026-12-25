@@ -1,0 +1,39 @@
+# How the "10 Seconds" videos are made
+
+## Files
+- `engine/lib.py`: drawing, captions, sound and rendering helpers. `engine/animals.py`: reusable drawings.
+- `week1/source/*.py`: seven finished examples. Read `snail.py` (quiz), `flood.py`, `whale.py`, `f1.py` and `ocean.py` (long video) before writing new ones.
+- `past_titles.txt`: every topic already used. Add each new title to it.
+- `schedule.json`: what goes out and when. The daily posting tasks read it from the `videos` branch.
+
+## Set-up
+Clone the repository, check out the `videos` branch and always push to that branch.
+`pip install --break-system-packages cairocffi numpy pillow` if missing. ffmpeg and the fonts Poppins and Anton are needed.
+Copy `engine/*.py` next to the new scripts in `weekN/source/`.
+`python3 name.py sheet` draws a contact sheet. `python3 name.py render` makes the finished mp4 with sound.
+
+## Formats
+- **Quiz ("10 Seconds to Answer")**: 1080x1920, 16 to 21 s. Question and options readable in the first frame, a 10-second countdown with ticks, then a drawn answer that explains why.
+- **"10 Seconds Before ..."**: 1080x1920, 18 to 24 s. The moment is named in the first frame, a visible 10-second countdown builds to the event, the event happens on screen, then one clear reason why.
+- **Long video**: 1920x1080, 3 min 5 s to 5 min, one continuous idea, plus a 1280x720 PNG thumbnail.
+
+## Quality rules
+- Every fact needs two reliable sources found by a web search in that run. Where estimates differ, say so. No invented numbers.
+- Each video gets its own palette, layout and structure. Never swap only the words in an old script.
+- Works with the sound off. Captions at most two short lines, 70 px or larger.
+- Keep text between y=200 and y=1540 and away from the right edge below y=900, where the app's buttons sit.
+- No real people, brand logos, liveries or known characters. No active disasters, gore or tragedy anniversaries.
+- Look at the contact sheet and fix overlaps, clipping, unreadable text and empty screens before rendering. After rendering, check frames from the mp4, its length and its loudness (mean near -14 dB, peak under -1 dB).
+
+## Titles, descriptions and hashtags
+- Title in English, under 100 characters, ending in `#Shorts` for vertical videos.
+- Description: two or three plain sentences, one question for the comments, a subscribe line, the sources, then 40 to 55 unique hashtags. Never more than 58 in total.
+- One translated title and short description for the target region.
+
+## schedule.json entry
+`date`, `slot` ("early" = quiz, "late" = before or long video), `approved`, `region`, `youtube_id` (null for new videos), `video_url` (raw link on the `videos` branch), `title`, `description`, `language_code`, `localized_title`, `localized_description`, and `thumbnail_url` for long videos.
+
+**`approved` starts as `false`. Only Faizal's own reply in chat, after he has been sent the videos, may turn it to `true`.**
+
+## Housekeeping
+Keep each mp4 under 40 MB. Remove mp4 files from `weekN` folders once all of that week's videos are public.
