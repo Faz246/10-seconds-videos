@@ -25,6 +25,9 @@ Copy `engine/*.py` next to the new scripts in `weekN/source/`.
 - No real people, brand logos, liveries or known characters. No active disasters, gore or tragedy anniversaries.
 - Look at the contact sheet and fix overlaps, clipping, unreadable text and empty screens before rendering. After rendering, check frames from the mp4, its length and its loudness (mean near -14 dB, peak under -1 dB).
 
+Examples of the right kind of opening: `week1/source/flood2.py` and `snail2.py`.
+Faizal has decided to stay on this channel, so do not suggest moving to a new one again unless he asks.
+
 ## Titles, descriptions and hashtags
 - Title in English, under 100 characters, ending in `#Shorts` for vertical videos.
 - Description: two or three plain sentences, one question for the comments, a subscribe line, the sources, then as many hashtags as truly describe the video (usually 30 to 45), never more than 58. Leave out #viral, #trending and any place, language or topic that is not in the video: YouTube can remove videos for unrelated hashtags.
