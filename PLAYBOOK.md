@@ -39,7 +39,7 @@ Across all Shorts up to 25 December 2026, only about 34% of feed views became en
 - One translated title and short description for the target region.
 
 ## schedule.json entry
-`date`, `slot` ("early" = quiz, "late" = before or long video), `approved`, `region`, `youtube_id` (null for new videos), `video_url` (raw link on the `videos` branch), `title`, `description`, `tags`, `language_code`, `localized_title`, `localized_description`, and `thumbnail_url` for long videos.
+`date`, `slot` ("early" = the main daily Short from either series, "late" = long video or an extra Short), `approved`, `region`, `youtube_id` (null for new videos), `video_url` (raw link on the `videos` branch), `title`, `description`, `tags`, `language_code`, `localized_title`, `localized_description`, and `thumbnail_url` for long videos.
 
 ## Release check (replaces approval by Faizal)
 On 26 December 2026 Faizal gave standing permission in chat to publish on the "10 Seconds" channel without approving each video. `approved` may be set to `true` only when every line below is true for that video. Otherwise leave it `false` and tell him why.
