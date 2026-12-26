@@ -41,10 +41,18 @@ Across all Shorts up to 25 December 2026, only about 34% of feed views became en
 ## schedule.json entry
 `date`, `slot` ("early" = quiz, "late" = before or long video), `approved`, `region`, `youtube_id` (null for new videos), `video_url` (raw link on the `videos` branch), `title`, `description`, `tags`, `language_code`, `localized_title`, `localized_description`, and `thumbnail_url` for long videos.
 
-**`approved` starts as `false`. Only Faizal's own reply in chat, after he has been sent the videos, may turn it to `true`.**
+## Release check (replaces approval by Faizal)
+On 26 December 2026 Faizal gave standing permission in chat to publish on the "10 Seconds" channel without approving each video. `approved` may be set to `true` only when every line below is true for that video. Otherwise leave it `false` and tell him why.
+1. Every fact on screen and in the text is confirmed by two reliable sources opened in that run.
+2. The topic is not in `past_titles.txt`, and the look and structure differ from the last three videos.
+3. Frames taken from the finished mp4 at the start, every scene change and the end show no overlap, clipping, typo or blank screen.
+4. Frame one is the most striking picture, with six words at most.
+5. Length, sound level, title length, hashtag count and the public file link have been checked by script.
+6. Nothing needs his judgment: no real people, brands, politics, religion, medical advice, current disasters, tragedies or paid promotion. If it does, ask him first.
+If he says stop, pause or no to a video, set it to `false` at once.
 
 ## Housekeeping
 Keep each mp4 under 40 MB. Remove mp4 files from `weekN` folders once all of that week's videos are public.
 
 ## First batch only
-Week 1 started a day early, so the batch made on 31 December 2026 also needs one early-slot quiz for 2027-01-01. Make and send that one first, because it posts the next day.
+Week 1 started a day early, so the batch made on 31 December 2026 also needs one early-slot quiz for 2027-01-01. Make that one first, because it posts the next day.
