@@ -13,9 +13,16 @@ Copy `engine/*.py` next to the new scripts in `weekN/source/`.
 `python3 name.py sheet` draws a contact sheet. `python3 name.py render` makes the finished mp4 with sound.
 
 ## Formats
-- **Quiz ("10 Seconds to Answer")**: 1080x1920, 16 to 21 s. Question and options readable in the first frame, a 10-second countdown with ticks, then a drawn answer that explains why.
-- **"10 Seconds Before ..."**: 1080x1920, 18 to 24 s. The moment is named in the first frame, a visible 10-second countdown builds to the event, the event happens on screen, then one clear reason why.
+- **Quiz ("10 Seconds to Answer")**: 1080x1920, 12 to 14 s. Question and options readable in the first frame, a 10-second countdown with ticks, then a quick drawn answer with a one-line reason. Something on screen must keep moving or changing during the countdown.
+- **"10 Seconds Before ..."**: 1080x1920, 11 to 14 s. The moment is named in the first frame, a visible 10-second countdown builds to the event, the event happens on screen, then one clear reason why.
 - **Long video**: 1920x1080, 3 min 5 s to 5 min, one continuous idea, plus a 1280x720 PNG thumbnail.
+
+## Length and topics (29 December 2026, after a channel review)
+These limits replace any longer length used in week 1.
+- Most Shorts with over 1,000 views ran about 11 s and were watched 105 to 150% on average (replays). Keep every Short to 11 to 14 s and make the last frame run into the first so it loops. Examples: `week1/source/whale2.py` and `f1b.py`.
+- Until mid-January 2027, favour whales and other sea animals, F1 and motorsport, and large natural events. Avoid household hazards (heaters, AC units, lifts, escalators), which got very few views.
+- Vary the opening words of titles from day to day.
+- Judge a video by average percentage viewed and engaged share, not by first-day views.
 
 ## Quality rules
 - Every fact needs two reliable sources found by a web search in that run. Where estimates differ, say so. No invented numbers.
