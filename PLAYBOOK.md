@@ -34,11 +34,17 @@ Plan only 3 to 4 days ahead, on Mondays and Thursdays, around what people are cu
 6. Aim for about two timely topics in every three Shorts; the rest are proven evergreen ones. If nothing timely fits, use an evergreen topic.
 Never use: disasters with victims while they are in the news, crime, politics, religion, celebrities, or unconfirmed claims.
 
-### Researched topics for 1 to 4 January 2027 (check the facts again before making them)
-- Fri 1 Jan: Kilauea lava fountains, Hawaii. Episode 59 on 28 December reached about 200 m and lasted about 2 hours (USGS). Angle: why lava shoots up like a fountain. Drop it if the eruption has become dangerous to people.
-- Sat 2 Jan, quiz: Earth is closest to the Sun around 2 to 3 January. Angle: closest to the Sun, so why is it winter in the north?
-- Sun 3 Jan: Quadrantid meteor shower, peak about 03:30 UTC on 4 January, best in the Northern Hemisphere, thin moon. Angle: these shooting stars come from asteroid 2003 EH1, probably a dead comet. "10 Seconds Before a Meteor Shower Peaks" was already used, so keep it clearly different.
-- Mon 4 Jan: Dakar Rally, Saudi Arabia, 1 to 15 January. Angle: why drivers let air out of their tyres on sand. No logos, real liveries or drivers.
+### Results and plan, 31 December 2026
+- The six videos posted 25 to 30 December had only 4 to 14 views each, so the fallback applies: at least two long, searchable videos a week and fewer Shorts. Week 2 has one long video (3 January, tornado types). **The run on Monday 4 January must make the second one**, for 5 to 7 January.
+- From 3 to 28 December, YouTube search brought about as many views (738) as the Shorts feed (741). Top searches: chimney fire, dam opening or water release, fire tornado, multi vortex tornado. Small numbers.
+- Topic for the run on Thursday 7 January: Dakar Rally tyres (why drivers let air out on sand). The 2027 race moved from Saudi Arabia to Portugal and Morocco, 9 to 23 January (Al Jazeera, 30 October 2026; FIA). Check again first. No logos, real liveries or drivers.
+- The Quadrantids (peak 4 January) were left out: "10 Seconds Before a Meteor Shower Peaks" was already used.
+- Bite force is a force, not a pressure: use newtons or pounds of force, never psi.
+
+### Technical notes
+- `CRF=27 PRE=veryfast python3 name.py render` keeps a 4-minute video under 40 MB. The sandbox replaces slower presets with its own settings.
+- YouTube chapters: the first starts at 0:00 and each must last at least 10 seconds.
+- Week 2 examples: `fri_bite.py` (bands that drop out), `sat_sun.py` (orbit and answer choices), `mon_lava.py` (rewind and countdown), `sun_tornado.py` (long, one road trip with cached backgrounds).
 
 ## Quality rules
 - Every fact needs two reliable sources found by a web search in that run. Where estimates differ, say so. No invented numbers.
@@ -76,9 +82,6 @@ If he says stop, pause or no to a video, set it to `false` at once.
 
 ## Housekeeping
 Keep each mp4 under 40 MB. Remove mp4 files from `weekN` folders once all of that week's videos are public.
-
-## First batch only
-Week 1 started a day early, so the batch made on 31 December 2026 also needs one early-slot quiz for 2027-01-01. Make that one first, because it posts the next day.
 
 ## Voice
 Faizal does not want to use his own voice (26 December 2026). Do not ask him for recordings. Videos must work fully with captions, music and sound effects. Use a narrator only if he supplies the audio file himself.

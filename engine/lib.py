@@ -110,7 +110,7 @@ def sheet(fn,W,H,ts,out,cols=5,w=380):
         C.save(); C.translate((i%cols)*w,(i//cols)*h); C.rectangle(0,0,w,h); C.clip(); C.scale(k,k); C.set_source_surface(render(fn,W,H,t)); C.paint(); C.restore()
     S.write_to_png(out)
 def seg(fn,W,H,a,b,out):
-    p=subprocess.Popen(f'ffmpeg -y -loglevel error -f rawvideo -pix_fmt bgr0 -s {W}x{H} -r {FPS} -i - -vf scale=out_color_matrix=bt709:out_range=tv -c:v libx264 -threads 1 -crf 19 -preset veryfast -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 {out}.tmp.mp4'.split(),stdin=subprocess.PIPE)
+    p=subprocess.Popen(f'ffmpeg -y -loglevel error -f rawvideo -pix_fmt bgr0 -s {W}x{H} -r {FPS} -i - -vf scale=out_color_matrix=bt709:out_range=tv -c:v libx264 -threads 1 -crf {os.environ.get('CRF','19')} -preset {os.environ.get('PRE','veryfast')} -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 {out}.tmp.mp4'.split(),stdin=subprocess.PIPE)
     for i in range(a,b): p.stdin.write(bytes(render(fn,W,H,i/FPS).get_data()))
     p.stdin.close(); assert p.wait()==0; os.rename(out+'.tmp.mp4',out+'.mp4')
 def main(name,fn,W,H,dur,ts,audio):
